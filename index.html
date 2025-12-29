@@ -19,21 +19,12 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Login Screen -->
-    <div class="login-screen" id="loginScreen">
-        <div class="login-box">
-            <h1>Documentation Builder</h1>
-            <p>Please log in to continue.</p>
-            <input type="text" id="username" placeholder="Username">
-            <input type="password" id="password" placeholder="Password">
-            <button onclick="login()">Login</button>
-            <p class="login-error" id="loginError"></p>
-            <p class="login-info">Hint: Try 'admin'/'admin123' or 'editor'/'editor123'</p>
-        </div>
-    </div>
+    <!-- *** LOGIN SCREEN REMOVED - AUTHENTICATION DISABLED *** -->
+    <!-- The login screen has been temporarily removed to allow full access to the application -->
 
     <!-- Main Application UI -->
-    <div class="app-container hidden" id="appContainer">
+    <!-- *** REMOVED 'hidden' CLASS - APP NOW VISIBLE BY DEFAULT *** -->
+    <div class="app-container" id="appContainer">
         <header class="header">
             <h1 id="appTitle">Documentation Builder</h1>
             <div class="team-info">
@@ -45,7 +36,8 @@
                 <div class="header-buttons">
                     <button class="btn btn-secondary" onclick="saveProject()">Backup</button>
                     <button class="btn btn-secondary" onclick="loadProject()">Restore</button>
-                    <button class="btn btn-secondary" onclick="logout()">Logout</button>
+                    <!-- *** LOGOUT BUTTON REMOVED *** -->
+                    <!-- <button class="btn btn-secondary" onclick="logout()">Logout</button> -->
                 </div>
             </div>
         </header>
@@ -58,7 +50,8 @@
                     <div class="sidebar-tab" id="tab-blocks" onclick="switchTab('blocks')">Blocks</div>
                     <div class="sidebar-tab" id="tab-clients" onclick="switchTab('clients')">Clients</div>
                     <div class="sidebar-tab" id="tab-templates" onclick="switchTab('templates')">Templates</div>
-                    <div class="sidebar-tab hidden" id="tab-admin" onclick="switchTab('admin')">Admin</div>
+                    <!-- *** ADMIN TAB - VISIBLE BUT DISABLED (No backend) *** -->
+                    <div class="sidebar-tab" id="tab-admin" onclick="switchTab('admin')">Admin</div>
                 </div>
                 
                 <!-- Documents Tab Content -->
@@ -121,12 +114,13 @@
                 <div class="sidebar-content" id="content-admin">
                     <div class="sidebar-header">
                         <h2>User Management</h2>
+                        <p style="color: #666; font-size: 0.9em; margin-top: 10px;">Note: User management is temporarily disabled (no backend)</p>
                     </div>
                     <div class="admin-list" id="userList">
                         <!-- User items will be rendered here -->
                         <div class="empty-state" id="usersEmptyState">
                             <div class="empty-state-icon">👥</div>
-                            <p>Loading user list...</p>
+                            <p>User management is temporarily disabled.</p>
                         </div>
                     </div>
                 </div>
